@@ -10,5 +10,9 @@ const { person, index } = Astro.props;
     {person.portrait ? <img class="organizer-avatar" src={publicPath(person.portrait)} alt="" width="88" height="88" loading="lazy" decoding="async" /> : <div class={`organizer-avatar avatar-${index % 3}`} aria-hidden="true">{person.initials}</div>}
     <a class="profile-link" href={person.website || `mailto:${person.email}`} aria-label={person.website ? `${person.name} — personal website` : `Email ${person.name}`}><Icon name={person.website ? 'external' : 'mail'} size={20} /></a>
   </div>
-  <h3>{person.name}</h3><p class="affiliation">{person.affiliation}</p><p class="country">{person.country}</p>
+  <h3 class:list={{ "name-spaced": person.name === "Yi Li" }}>{person.name}</h3><p class="affiliation">{person.affiliation}</p><p class="country">{person.country}</p>
 </article>
+
+<style>
+  .name-spaced { word-spacing: .2em; }
+</style>
