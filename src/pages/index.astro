@@ -53,7 +53,6 @@ const submissionWindow = dates.find(date => date.label === 'Rolling submissions'
             <span class="pill"><span class="coral-dot"></span> PREPARE YOUR CONTRIBUTION</span>
             <p class="aside-overline">ROLLING SUBMISSIONS</p>
             <p class="deadline-display">{submissionWindow?.display || 'To be announced'}<span>{submissionWindow?.note}</span></p>
-            <div class="aside-rule"></div><h3>Submission scope</h3><p>Submissions should identify a question relevant to at least one of the three workshop themes.</p>
             {submissions.url ? <a class="button primary full-width" href={submissions.url}>Submit your work <Icon name="arrow" size={18} /></a> : <><button class="button unavailable full-width" type="button" disabled>Submission portal coming soon</button><p class="small-note">The submission link will appear here when the call opens.</p></>}
           </aside>
         </div>
