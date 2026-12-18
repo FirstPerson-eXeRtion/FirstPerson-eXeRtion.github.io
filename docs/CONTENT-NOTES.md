@@ -3,7 +3,7 @@
 Reviewed 14 October 2026.
 
 - Primary source: the FPXR proposal supplied by the organizer, initially `_VR_27_Workshop__First_Person_eXeRtion (1).pdf`. During revisions this file was no longer present; the updated `_VR_27_Workshop__First_Person_eXeRtion.pdf` in the same Downloads folder was read. Its section 6 matches the organizer's corrected timeline, and section 4 states that accepted papers will be archived in the IEEE Digital Library. The proposal is internal and is not copied into the public website.
-- User confirmed acceptance at IEEE VR 2027 and the final timeline: 20 October 2026 call, 20 December 2026 submission, 3 January 2027 internal reviews, 7 January 2027 notification, and 12 January 2027 camera-ready. All deadlines are 23:59 AoE (UTC−12).
+- User confirmed acceptance at IEEE VR 2027 and the final timeline: 20 October 2026 call, 13–23 December 2026 rolling submissions, 3 January 2027 internal reviews, 7 January 2027 notification, and 12 January 2027 camera-ready. All deadlines are 23:59 AoE (UTC−12).
 - [IEEE VR 2027](https://ieeevr.org/2027/) confirms Melbourne, Australia and the conference dates, 27 February–3 March 2027.
 - [Official workshop information](https://ieeevr.org/2027/contribute/workshops/) confirms the 27–28 February workshop window. It does not assign FPXR a particular day or room.
 - [First-Person Vis 2024](https://firstpersonvis.github.io/) supplied the information-architecture reference. Public predecessor links were removed at the organizer's request; its submission rules were not carried over.
